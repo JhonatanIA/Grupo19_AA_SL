@@ -3,3 +3,4 @@ polars
 numpy
 matplotlib
 tensorflow
+fastexcel
